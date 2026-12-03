@@ -1,0 +1,42 @@
+2026-12-03 05:03:20,372 | INFO | talento_tech | test_obtener_usuario_exitoso - Iniciando GET a https://reqres.in/api/users/2
+2026-12-03 05:03:21,100 | INFO | talento_tech | test_obtener_usuario_exitoso - GET /users/2 validado correctamente en 0.72s
+2026-12-03 05:03:21,103 | INFO | talento_tech | test_obtener_usuario_inexistente - Iniciando GET negativo a https://reqres.in/api/users/999
+2026-12-03 05:03:21,644 | INFO | talento_tech | test_obtener_usuario_inexistente - Escenario negativo 404 validado correctamente
+2026-12-03 05:03:21,648 | INFO | talento_tech | test_crear_usuario - Iniciando POST a https://reqres.in/api/users con payload: {'email': 'jose.montezuma@bue.edu.ar', 'first_name': 'Jose', 'last_name': 'Montezuma', 'job': 'Instructor'}
+2026-12-03 05:03:23,159 | INFO | talento_tech | test_crear_usuario - Usuario creado con ID 225
+2026-12-03 05:03:23,163 | INFO | talento_tech | test_eliminar_usuario - Iniciando DELETE a https://reqres.in/api/users/2
+2026-12-03 05:03:23,688 | INFO | talento_tech | test_eliminar_usuario - DELETE /users/2 validado correctamente
+2026-12-03 05:03:25,240 | INFO | talento_tech | test_cart - Iniciando prueba de carrito para: Sauce Labs Backpack
+2026-12-03 05:03:25,761 | INFO | talento_tech | test_cart - Login exitoso con standard_user
+2026-12-03 05:03:25,847 | INFO | talento_tech | test_cart - Producto 'Sauce Labs Backpack' agregado al carrito
+2026-12-03 05:03:25,888 | INFO | talento_tech | test_cart - Navegación hacia el carrito completada
+2026-12-03 05:03:25,903 | INFO | talento_tech | test_cart - Validación de nombre y precio exitosa para 'Sauce Labs Backpack'
+2026-12-03 05:03:26,825 | INFO | talento_tech | test_cart - Iniciando prueba de carrito para: Sauce Labs Bike Light
+2026-12-03 05:03:27,162 | INFO | talento_tech | test_cart - Login exitoso con standard_user
+2026-12-03 05:03:27,215 | INFO | talento_tech | test_cart - Producto 'Sauce Labs Bike Light' agregado al carrito
+2026-12-03 05:03:27,252 | INFO | talento_tech | test_cart - Navegación hacia el carrito completada
+2026-12-03 05:03:27,269 | INFO | talento_tech | test_cart - Validación de nombre y precio exitosa para 'Sauce Labs Bike Light'
+2026-12-03 05:03:28,174 | INFO | talento_tech | test_checkout_exitoso - Iniciando prueba de checkout exitoso (E2E)
+2026-12-03 05:03:28,622 | INFO | talento_tech | test_checkout_exitoso - Login exitoso con standard_user
+2026-12-03 05:03:28,726 | INFO | talento_tech | test_checkout_exitoso - Producto agregado y navegación hacia checkout completada
+2026-12-03 05:03:28,835 | INFO | talento_tech | test_checkout_exitoso - Datos de envío completados
+2026-12-03 05:03:28,884 | INFO | talento_tech | test_checkout_exitoso - Orden finalizada
+2026-12-03 05:03:28,892 | INFO | talento_tech | test_checkout_exitoso - Confirmación de compra validada correctamente
+2026-12-03 05:03:29,815 | INFO | talento_tech | test_checkout_datos_incompletos - Iniciando prueba negativa de checkout con datos incompletos
+2026-12-03 05:03:30,422 | INFO | talento_tech | test_checkout_datos_incompletos - Intento de continuar con formulario vacío ejecutado
+2026-12-03 05:03:30,430 | INFO | talento_tech | test_checkout_datos_incompletos - Mensaje de validación de campo obligatorio verificado
+2026-12-03 05:03:31,388 | INFO | talento_tech | test_inventory - Iniciando prueba de inventario
+2026-12-03 05:03:31,807 | INFO | talento_tech | test_inventory - Login exitoso en test de inventario
+2026-12-03 05:03:31,852 | INFO | talento_tech | test_inventory - Validación de catálogo, precios y controles completada
+2026-12-03 05:03:32,758 | INFO | talento_tech | test_login - Iniciando prueba de login
+2026-12-03 05:03:32,979 | INFO | talento_tech | test_login - pagina abierta correctamente
+2026-12-03 05:03:33,095 | INFO | talento_tech | test_login - Ingreso de credenciales
+2026-12-03 05:03:33,105 | INFO | talento_tech | test_login - Login exitoso
+2026-12-03 05:03:34,024 | INFO | talento_tech | test_login - Iniciando prueba de login
+2026-12-03 05:03:34,317 | INFO | talento_tech | test_login - pagina abierta correctamente
+2026-12-03 05:03:34,436 | INFO | talento_tech | test_login - Ingreso de credenciales
+2026-12-03 05:03:34,447 | INFO | talento_tech | test_login - Prueba de mensaje de error valida
+2026-12-03 05:03:35,344 | INFO | talento_tech | test_login - Iniciando prueba de login
+2026-12-03 05:03:35,562 | INFO | talento_tech | test_login - pagina abierta correctamente
+2026-12-03 05:03:35,678 | INFO | talento_tech | test_login - Ingreso de credenciales
+2026-12-03 05:03:35,690 | INFO | talento_tech | test_login - Prueba de mensaje de error valida

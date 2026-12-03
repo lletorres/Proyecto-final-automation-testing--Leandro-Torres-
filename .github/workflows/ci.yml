@@ -1,0 +1,52 @@
+# Nombre del flujo de trabajo que aparecerá en la pestaña "Actions" de GitHub
+name: Suite de Pruebas Automatizadas (UI + API)
+
+# Eventos que disparan la ejecución automática del pipeline
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  # Permite lanzar las pruebas manualmente desde la interfaz web de GitHub
+  workflow_dispatch:
+
+jobs:
+  ejecutar-tests:
+    name: Ejecutar Pytest en Ubuntu
+    # Sistema operativo virtual donde correrán las pruebas (ya incluye Google Chrome)
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Descarga el código de tu repositorio dentro del servidor virtual
+      - name: Clonar repositorio
+        uses: actions/checkout@v4
+
+      # 2. Configura Python 3.12 y activa caché de pip para acelerar futuras ejecuciones
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      # 3. Instala las librerías definidas en requirements.txt
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      # 4. Ejecuta la suite completa (usa automáticamente las opciones de pytest.ini)
+      # GitHub define CI=true por defecto, activando el modo headless en conftest.py
+      - name: Ejecutar pruebas automatizadas
+        run: pytest
+
+      # 5. Sube el reporte HTML, las capturas y los logs como artefacto descargable
+      # "if: always()" garantiza que los reportes se guarden incluso si algún test falla
+      - name: Publicar reportes y logs como artefactos
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reportes-y-logs-ejecucion
+          path: |
+            reports/
+            logs/
+          retention-days: 14
