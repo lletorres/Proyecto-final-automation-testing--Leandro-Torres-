@@ -1,0 +1,18 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos compilados y caché de Python / Pytest
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Archivos del sistema operativo (macOS / Windows)
+.DS_Store
+Thumbs.db
+
+# Evidencias generadas en ejecuciones locales (GitHub Actions las publica como artefactos)
+logs/*.log
+reports/screenshots/*.png
