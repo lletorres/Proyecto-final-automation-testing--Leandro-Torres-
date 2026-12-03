@@ -1,0 +1,8 @@
+2026-12-03 04:54:49,239 INFO talento_tech test_obtener_usuario_exitoso - Iniciando GET a https://reqres.in/api/users/2
+2026-12-03 04:54:52,014 INFO talento_tech test_obtener_usuario_exitoso - GET /users/2 validado correctamente en 2.77s
+2026-12-03 04:54:52,018 INFO talento_tech test_obtener_usuario_inexistente - Iniciando GET negativo a https://reqres.in/api/users/999
+2026-12-03 04:54:52,557 INFO talento_tech test_obtener_usuario_inexistente - Escenario negativo 404 validado correctamente
+2026-12-03 04:54:52,558 INFO talento_tech test_crear_usuario - Iniciando POST a https://reqres.in/api/users con payload: {'email': 'jose.montezuma@bue.edu.ar', 'first_name': 'Jose', 'last_name': 'Montezuma', 'job': 'Instructor'}
+2026-12-03 04:54:53,065 INFO talento_tech test_crear_usuario - Usuario creado con ID 365
+2026-12-03 04:54:53,068 INFO talento_tech test_eliminar_usuario - Iniciando DELETE a https://reqres.in/api/users/2
+2026-12-03 04:54:53,584 INFO talento_tech test_eliminar_usuario - DELETE /users/2 validado correctamente

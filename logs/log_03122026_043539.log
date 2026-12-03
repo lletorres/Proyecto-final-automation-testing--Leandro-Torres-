@@ -1,0 +1,30 @@
+2026-12-03 04:35:43,300 INFO talento_tech test_login - Iniciando prueba de login
+2026-12-03 04:35:44,165 INFO talento_tech test_login - pagina abierta correctamente
+2026-12-03 04:35:44,290 INFO talento_tech test_login - Ingreso de credenciales
+2026-12-03 04:35:44,292 INFO talento_tech test_login - Login exitoso
+2026-12-03 04:35:45,247 INFO talento_tech test_login - Iniciando prueba de login
+2026-12-03 04:35:45,528 INFO talento_tech test_login - pagina abierta correctamente
+2026-12-03 04:35:45,643 INFO talento_tech test_login - Ingreso de credenciales
+2026-12-03 04:35:45,654 INFO talento_tech test_login - Prueba de mensaje de error valida
+2026-12-03 04:35:46,558 INFO talento_tech test_login - Iniciando prueba de login
+2026-12-03 04:35:46,761 INFO talento_tech test_login - pagina abierta correctamente
+2026-12-03 04:35:46,881 INFO talento_tech test_login - Ingreso de credenciales
+2026-12-03 04:35:46,893 INFO talento_tech test_login - Prueba de mensaje de error valida
+2026-12-03 04:35:49,266 INFO talento_tech test_cart - Iniciando prueba de carrito para: Sauce Labs Backpack
+2026-12-03 04:35:49,700 INFO talento_tech test_cart - Login exitoso con standard_user
+2026-12-03 04:35:49,742 INFO talento_tech test_cart - Producto 'Sauce Labs Backpack' agregado al carrito
+2026-12-03 04:35:49,777 INFO talento_tech test_cart - Navegación hacia el carrito completada
+2026-12-03 04:35:49,792 INFO talento_tech test_cart - Validación de nombre y precio exitosa para 'Sauce Labs Backpack'
+2026-12-03 04:35:50,688 INFO talento_tech test_cart - Iniciando prueba de carrito para: Sauce Labs Bike Light
+2026-12-03 04:35:51,482 INFO talento_tech test_cart - Login exitoso con standard_user
+2026-12-03 04:35:51,574 INFO talento_tech test_cart - Producto 'Sauce Labs Bike Light' agregado al carrito
+2026-12-03 04:35:51,605 INFO talento_tech test_cart - Navegación hacia el carrito completada
+2026-12-03 04:35:53,093 INFO talento_tech test_checkout_exitoso - Iniciando prueba de checkout exitoso (E2E)
+2026-12-03 04:35:53,701 INFO talento_tech test_checkout_exitoso - Login exitoso con standard_user
+2026-12-03 04:35:53,823 INFO talento_tech test_checkout_exitoso - Producto agregado y navegación hacia checkout completada
+2026-12-03 04:35:53,938 INFO talento_tech test_checkout_exitoso - Datos de envío completados
+2026-12-03 04:35:53,982 INFO talento_tech test_checkout_exitoso - Orden finalizada
+2026-12-03 04:35:54,046 INFO talento_tech test_checkout_exitoso - Confirmación de compra validada correctamente
+2026-12-03 04:35:54,957 INFO talento_tech test_checkout_datos_incompletos - Iniciando prueba negativa de checkout con datos incompletos
+2026-12-03 04:35:55,706 INFO talento_tech test_checkout_datos_incompletos - Intento de continuar con formulario vacío ejecutado
+2026-12-03 04:35:55,714 INFO talento_tech test_checkout_datos_incompletos - Mensaje de validación de campo obligatorio verificado

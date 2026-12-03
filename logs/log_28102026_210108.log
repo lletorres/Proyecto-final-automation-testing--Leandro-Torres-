@@ -1,0 +1,12 @@
+2026-10-28 21:01:09,326 INFO talento_tech test_login - Iniciando prueba de login
+2026-10-28 21:01:09,623 INFO talento_tech test_login - pagina abierta correctamente
+2026-10-28 21:01:09,747 INFO talento_tech test_login - Ingreso de credenciales
+2026-10-28 21:01:09,757 INFO talento_tech test_login - Login exitoso
+2026-10-28 21:01:10,334 INFO talento_tech test_login - Iniciando prueba de login
+2026-10-28 21:01:10,596 INFO talento_tech test_login - pagina abierta correctamente
+2026-10-28 21:01:10,720 INFO talento_tech test_login - Ingreso de credenciales
+2026-10-28 21:01:10,731 INFO talento_tech test_login - Prueba de mensaje de error valida
+2026-10-28 21:01:11,291 INFO talento_tech test_login - Iniciando prueba de login
+2026-10-28 21:01:11,572 INFO talento_tech test_login - pagina abierta correctamente
+2026-10-28 21:01:11,678 INFO talento_tech test_login - Ingreso de credenciales
+2026-10-28 21:01:11,691 INFO talento_tech test_login - Prueba de mensaje de error valida

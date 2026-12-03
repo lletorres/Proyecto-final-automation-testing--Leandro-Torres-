@@ -27,7 +27,7 @@ class InventoryPage:
        return menu.is_displayed() 
 
     def filtro_visible(self):
-           filtro = self.driver.find_element(By.ID,"product_sort_container")
+           filtro = self.driver.find_element(By.CLASS_NAME, "product_sort_container")
     
            return filtro.is_displayed() 
        
@@ -47,3 +47,5 @@ class InventoryPage:
 
     def ir_al_carrito(self):
         self.wait.until(EC.element_to_be_clickable((By.CLASS_NAME,"shopping_cart_link"))).click()
+        # Esperamos a que el navegador complete la navegación hacia cart.html
+        self.wait.until(EC.url_contains("cart.html"))
