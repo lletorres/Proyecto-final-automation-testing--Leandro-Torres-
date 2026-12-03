@@ -33,4 +33,4 @@ Instalar las dependecias:
 ## Casos de prueba
 - Login exitoso
 - Agregar producto al carrito
-- Verificar producto al carrito
+- Verificar producto al carrito# Entrega_Final_QA_Automation_Leandro_Torres
